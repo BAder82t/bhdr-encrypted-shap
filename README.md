@@ -119,6 +119,14 @@ If you are a regulated-industry buyer (bank MRM, insurance, medtech,
 government), start at [cipherexplain.com](https://cipherexplain.com) —
 not here.
 
+## Related VaultBytes projects
+
+- [fairlearn-fhe](https://github.com/BAder82t/fairlearn-fhe): Fairlearn metrics on encrypted predictions.
+- [regaudit-fhe](https://github.com/BAder82t/regaudit-fhe): signed, checkable evidence for AI audits.
+- [FHE Oracle](https://github.com/BAder82t/fhe-oracle-oss): searches for inputs where an encrypted program diverges from its plaintext reference.
+
+All projects are listed in the [VaultBytes open-source index](https://github.com/BAder82t/vaultbytes-oss).
+
 ## License
 
 `bhdr-encrypted-shap` is published under three independent licenses to cover the
